@@ -1,0 +1,14 @@
+<div *ngIf="selectedTask" class="task-container">
+  <h2>{{ selectedTask.name }}</h2>
+  <p>{{ selectedTask.description }}</p>
+
+  <!-- חץ אחורה -->
+  <button class="arrow left" (click)="prevTask()" [disabled]="selectedTaskIndex === 0">
+    &#8592;
+  </button>
+
+  <!-- חץ קדימה -->
+  <button class="arrow right" (click)="nextTask()" [disabled]="selectedTaskIndex === tasks.length - 1">
+    &#8594;
+  </button>
+</div>

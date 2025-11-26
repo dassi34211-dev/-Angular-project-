@@ -1,0 +1,30 @@
+.task-container {
+  position: relative;
+  padding: 20px;
+  border: 1px solid #ccc;
+  width: 300px;
+  margin: auto;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: transparent;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.arrow.left {
+  left: -40px;
+}
+
+.arrow.right {
+  right: -40px;
+}
+
+.arrow:disabled {
+  color: #ccc;
+  cursor: default;
+}
